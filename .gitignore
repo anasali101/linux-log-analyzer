@@ -1,0 +1,22 @@
+# Generated reports and collected system logs
+reports/
+
+# Local backup files
+*.backup
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
